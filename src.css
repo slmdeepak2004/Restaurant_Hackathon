@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.Header{
+    background-color: black;
+    color: white;
+    height: 80px;
+    padding: 10px;;
+}
+.front{
+    display: flex;
+    text-align: center;
+    margin-left: 150px;
+}
+nav{
+    text-align: center;
+    margin-top: 20px;
+}
+nav.hover{
+    color: red;
+    cursor: pointer;
+}
